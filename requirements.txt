@@ -2,5 +2,5 @@ fastapi
 pandas
 pydantic
 pymongo
-multipart
+python-multipart
 uvicorn
