@@ -1,0 +1,6 @@
+fastapi
+pandas
+pydantic
+pymongo
+multipart-python
+uvicorn
