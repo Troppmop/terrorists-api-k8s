@@ -1,0 +1,3 @@
+docker login
+docker build -t dovidtroppe/terrorist-api:v1 .
+docker push dovidtroppe/terrorist-api:v1
