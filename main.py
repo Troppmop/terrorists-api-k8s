@@ -13,4 +13,8 @@ def terrorist_pipeline(file: UploadFile = File(...)):
     df = pd.read_csv(data)
     data.close()
     file.file.close()
-    return json.loads(df.head().to_json())
+    sort_by_danger = df.sort_values('danger_rate', ascending=False)
+    top_five_danger = sort_by_danger.head(5)
+    response = top_five_danger.to_dict()
+    
+    return response
